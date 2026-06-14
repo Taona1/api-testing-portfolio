@@ -1,0 +1,17 @@
+{
+  "name": "api-testing-portfolio",
+  "version": "1.0.0",
+  "description": "REST API test suite using Playwright — Restful Booker API",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth",
+    "test:bookings": "playwright test tests/bookings",
+    "test:health": "playwright test tests/health",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
